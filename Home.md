@@ -1,4 +1,4 @@
-# All of CS:GO's server centers and their IP ranges: 
+# Valve Matchmaking IP Ranges: All of CS:GO's server centers
 
 ## Get CSGO free skins at http://swrskin.com
 
